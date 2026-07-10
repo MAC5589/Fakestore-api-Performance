@@ -1,0 +1,209 @@
+2026-07-10 16:34:34,577 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-07-10 16:34:34,587 INFO o.a.j.JMeter: Loading user properties from: C:\Users\migue\Desktop\apache-jmeter-5.6.3\bin\user.properties
+2026-07-10 16:34:34,587 INFO o.a.j.JMeter: Loading system properties from: C:\Users\migue\Desktop\apache-jmeter-5.6.3\bin\system.properties
+2026-07-10 16:34:34,591 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-07-10 16:34:34,591 INFO o.a.j.JMeter: Version 5.6.3
+2026-07-10 16:34:34,591 INFO o.a.j.JMeter: java.version=17.0.19
+2026-07-10 16:34:34,591 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-07-10 16:34:34,591 INFO o.a.j.JMeter: os.name=Windows 11
+2026-07-10 16:34:34,591 INFO o.a.j.JMeter: os.arch=amd64
+2026-07-10 16:34:34,593 INFO o.a.j.JMeter: os.version=10.0
+2026-07-10 16:34:34,593 INFO o.a.j.JMeter: file.encoding=Cp1252
+2026-07-10 16:34:34,593 INFO o.a.j.JMeter: java.awt.headless=true
+2026-07-10 16:34:34,593 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-07-10 16:34:34,593 INFO o.a.j.JMeter: Available Processors =20
+2026-07-10 16:34:34,598 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-07-10 16:34:34,598 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-07-10 16:34:34,598 INFO o.a.j.JMeter: JMeterHome=C:\Users\migue\Desktop\apache-jmeter-5.6.3
+2026-07-10 16:34:34,598 INFO o.a.j.JMeter: user.dir  =C:\Users\migue\Documents\GitHub\API-Perfomance-Test-Tienda-Falsa
+2026-07-10 16:34:34,598 INFO o.a.j.JMeter: PWD       =C:\Users\migue\Documents\GitHub\API-Perfomance-Test-Tienda-Falsa
+2026-07-10 16:34:44,122 INFO o.a.j.JMeter: IP: 169.254.83.107 Name: Miguel FullName: Miguel
+2026-07-10 16:34:44,133 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'C:\Users\migue\Documents\GitHub\API-Perfomance-Test-Tienda-Falsa\reports\html'
+2026-07-10 16:34:44,134 INFO o.a.j.s.FileServer: Default base='C:\Users\migue\Documents\GitHub\API-Perfomance-Test-Tienda-Falsa'
+2026-07-10 16:34:44,135 INFO o.a.j.s.FileServer: Set new base='C:\Users\migue\Documents\GitHub\API-Perfomance-Test-Tienda-Falsa\test-plan'
+2026-07-10 16:34:44,242 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-07-10 16:34:44,254 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-07-10 16:34:44,255 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-07-10 16:34:44,257 INFO o.a.j.s.SaveService: Loading file: test-plan\Smoke Test - Product Service.jmx
+2026-07-10 16:34:44,285 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-07-10 16:34:44,285 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-07-10 16:34:44,286 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-07-10 16:34:44,286 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-07-10 16:34:44,286 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-07-10 16:34:44,286 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-07-10 16:34:44,313 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-07-10 16:34:44,315 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-07-10 16:34:44,315 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: results\results.jtl
+2026-07-10 16:34:44,315 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\Users\migue\Desktop\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-07-10 16:34:44,316 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-07-10 16:34:44,319 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-07-10 16:34:44,321 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-07-10 16:34:44,321 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-07-10 16:34:44,321 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-07-10 16:34:44,321 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-07-10 16:34:44,321 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-07-10 16:34:44,321 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-07-10 16:34:44,321 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-07-10 16:34:44,321 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-07-10 16:34:44,324 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-07-10 16:34:44,324 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-07-10 16:34:44,324 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-07-10 16:34:44,324 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-07-10 16:34:44,324 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-07-10 16:34:44,324 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-07-10 16:34:44,324 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-07-10 16:34:44,324 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-07-10 16:34:44,325 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-07-10 16:34:44,325 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-07-10 16:34:44,325 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-07-10 16:34:44,325 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-07-10 16:34:44,325 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-07-10 16:34:44,325 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-07-10 16:34:44,325 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-07-10 16:34:44,325 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-07-10 16:34:44,331 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-07-10 16:34:44,332 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-07-10 16:34:44,332 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-07-10 16:34:44,334 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-07-10 16:34:44,334 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-07-10 16:34:44,367 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\migue\Desktop\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-manager-1.12.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-07-10 16:34:44,416 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\migue\Desktop\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-casutg-3.1.1.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-07-10 16:34:44,434 INFO o.a.j.JMeter: Running test (1783715684434)
+2026-07-10 16:34:44,442 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Performance Test - Product Service Ultimate
+2026-07-10 16:34:44,442 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group Performance Test - Product Service Ultimate.
+2026-07-10 16:34:44,442 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-07-10 16:34:44,442 INFO k.a.j.t.AbstractSimpleThreadGroup: Starting thread group number 1 threads 100
+2026-07-10 16:34:44,476 INFO k.a.j.t.AbstractSimpleThreadGroup: Started thread group number 1
+2026-07-10 16:34:44,476 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-07-10 16:34:45,445 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-100
+2026-07-10 16:34:45,447 INFO o.a.j.s.FileServer: Stored: ../data/product-ids.csv
+2026-07-10 16:34:45,463 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = Miguel
+2026-07-10 16:34:45,466 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-07-10 16:34:45,466 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-07-10 16:34:45,466 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-07-10 16:34:45,466 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-07-10 16:34:45,466 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-07-10 16:34:45,553 INFO o.a.j.p.h.s.h.LazyLayeredConnectionSocketFactory: Setting up HTTPS TrustAll Socket Factory
+2026-07-10 16:34:45,558 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2026-07-10 16:34:45,558 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2026-07-10 16:34:45,629 INFO o.a.j.u.SSLManager: JmeterKeyStore Location:  type JKS
+2026-07-10 16:34:45,630 INFO o.a.j.u.SSLManager: KeyStore created OK
+2026-07-10 16:34:45,630 WARN o.a.j.u.SSLManager: Keystore file not found, loading empty keystore
+2026-07-10 16:34:46,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-99
+2026-07-10 16:34:47,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-98
+2026-07-10 16:34:48,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-97
+2026-07-10 16:34:49,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-96
+2026-07-10 16:34:50,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-95
+2026-07-10 16:34:51,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-94
+2026-07-10 16:34:52,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-93
+2026-07-10 16:34:53,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-92
+2026-07-10 16:34:54,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-91
+2026-07-10 16:34:55,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-90
+2026-07-10 16:34:56,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-89
+2026-07-10 16:34:57,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-88
+2026-07-10 16:34:58,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-87
+2026-07-10 16:34:59,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-86
+2026-07-10 16:35:00,030 INFO o.a.j.r.Summariser: summary +    440 in 00:00:16 =   28.2/s Avg:   252 Min:   214 Max:   680 Err:     0 (0.00%) Active: 15 Started: 15 Finished: 0
+2026-07-10 16:35:00,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-85
+2026-07-10 16:35:01,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-84
+2026-07-10 16:35:02,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-83
+2026-07-10 16:35:03,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-82
+2026-07-10 16:35:04,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-81
+2026-07-10 16:35:05,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-80
+2026-07-10 16:35:06,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-79
+2026-07-10 16:35:07,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-78
+2026-07-10 16:35:08,444 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-77
+2026-07-10 16:35:09,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-76
+2026-07-10 16:35:10,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-75
+2026-07-10 16:35:11,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-74
+2026-07-10 16:35:12,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-73
+2026-07-10 16:35:13,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-72
+2026-07-10 16:35:14,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-71
+2026-07-10 16:35:15,445 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-70
+2026-07-10 16:35:16,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-69
+2026-07-10 16:35:17,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-68
+2026-07-10 16:35:18,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-67
+2026-07-10 16:35:19,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-66
+2026-07-10 16:35:20,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-65
+2026-07-10 16:35:21,444 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-64
+2026-07-10 16:35:22,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-63
+2026-07-10 16:35:23,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-62
+2026-07-10 16:35:24,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-61
+2026-07-10 16:35:25,445 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-60
+2026-07-10 16:35:26,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-59
+2026-07-10 16:35:27,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-58
+2026-07-10 16:35:28,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-57
+2026-07-10 16:35:29,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-56
+2026-07-10 16:35:30,005 INFO o.a.j.r.Summariser: summary +   3743 in 00:00:30 =  124.9/s Avg:   239 Min:   210 Max:   449 Err:     0 (0.00%) Active: 45 Started: 45 Finished: 0
+2026-07-10 16:35:30,005 INFO o.a.j.r.Summariser: summary =   4183 in 00:00:46 =   91.8/s Avg:   240 Min:   210 Max:   680 Err:     0 (0.00%)
+2026-07-10 16:35:30,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-55
+2026-07-10 16:35:31,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-54
+2026-07-10 16:35:32,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-53
+2026-07-10 16:35:33,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-52
+2026-07-10 16:35:34,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-51
+2026-07-10 16:35:35,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-50
+2026-07-10 16:35:36,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-49
+2026-07-10 16:35:37,451 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-48
+2026-07-10 16:35:38,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-47
+2026-07-10 16:35:39,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-46
+2026-07-10 16:35:40,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-45
+2026-07-10 16:35:41,446 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-44
+2026-07-10 16:35:42,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-43
+2026-07-10 16:35:43,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-42
+2026-07-10 16:35:44,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-41
+2026-07-10 16:35:45,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-40
+2026-07-10 16:35:46,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-39
+2026-07-10 16:35:47,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-38
+2026-07-10 16:35:48,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-37
+2026-07-10 16:35:49,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-36
+2026-07-10 16:35:50,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-35
+2026-07-10 16:35:51,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-34
+2026-07-10 16:35:52,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-33
+2026-07-10 16:35:53,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-32
+2026-07-10 16:35:54,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-31
+2026-07-10 16:35:55,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-30
+2026-07-10 16:35:56,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-29
+2026-07-10 16:35:57,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-28
+2026-07-10 16:35:58,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-27
+2026-07-10 16:35:59,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-26
+2026-07-10 16:36:00,008 INFO o.a.j.r.Summariser: summary +   7531 in 00:00:30 =  251.0/s Avg:   238 Min:   208 Max:   650 Err:     0 (0.00%) Active: 75 Started: 75 Finished: 0
+2026-07-10 16:36:00,008 INFO o.a.j.r.Summariser: summary =  11714 in 00:01:16 =  155.0/s Avg:   239 Min:   208 Max:   680 Err:     0 (0.00%)
+2026-07-10 16:36:00,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-25
+2026-07-10 16:36:01,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-24
+2026-07-10 16:36:02,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-23
+2026-07-10 16:36:03,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-22
+2026-07-10 16:36:04,444 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-21
+2026-07-10 16:36:05,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-20
+2026-07-10 16:36:06,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-19
+2026-07-10 16:36:07,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-18
+2026-07-10 16:36:08,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-17
+2026-07-10 16:36:09,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-16
+2026-07-10 16:36:10,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-15
+2026-07-10 16:36:11,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-14
+2026-07-10 16:36:12,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-13
+2026-07-10 16:36:13,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-12
+2026-07-10 16:36:14,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-11
+2026-07-10 16:36:15,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-10
+2026-07-10 16:36:16,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-9
+2026-07-10 16:36:17,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-8
+2026-07-10 16:36:18,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-7
+2026-07-10 16:36:19,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-6
+2026-07-10 16:36:20,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-5
+2026-07-10 16:36:21,444 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-4
+2026-07-10 16:36:22,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-3
+2026-07-10 16:36:23,442 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-2
+2026-07-10 16:36:24,443 INFO o.a.j.t.JMeterThread: Thread started: Performance Test - Product Service Ultimate 1-1
+2026-07-10 16:36:30,001 INFO o.a.j.r.Summariser: summary +  19338 in 00:00:30 =  644.8/s Avg:   138 Min:     1 Max:   495 Err: 14693 (75.98%) Active: 100 Started: 100 Finished: 0
+2026-07-10 16:36:30,001 INFO o.a.j.r.Summariser: summary =  31052 in 00:01:46 =  294.1/s Avg:   176 Min:     1 Max:   680 Err: 14693 (47.32%)
+2026-07-10 16:37:00,001 INFO o.a.j.r.Summariser: summary +  27011 in 00:00:30 =  900.3/s Avg:   109 Min:     3 Max:   667 Err: 26557 (98.32%) Active: 100 Started: 100 Finished: 0
+2026-07-10 16:37:00,001 INFO o.a.j.r.Summariser: summary =  58063 in 00:02:16 =  428.3/s Avg:   145 Min:     1 Max:   680 Err: 41250 (71.04%)
+2026-07-10 16:37:30,000 INFO o.a.j.r.Summariser: summary +  22428 in 00:00:30 =  747.6/s Avg:   125 Min:     1 Max:   659 Err: 18658 (83.19%) Active: 100 Started: 100 Finished: 0
+2026-07-10 16:37:30,001 INFO o.a.j.r.Summariser: summary =  80491 in 00:02:46 =  486.2/s Avg:   139 Min:     1 Max:   680 Err: 59908 (74.43%)
+2026-07-10 16:38:00,001 INFO o.a.j.r.Summariser: summary +  18595 in 00:00:30 =  619.8/s Avg:   151 Min:     1 Max:   690 Err: 11102 (59.70%) Active: 100 Started: 100 Finished: 0
+2026-07-10 16:38:00,001 INFO o.a.j.r.Summariser: summary =  99086 in 00:03:16 =  506.7/s Avg:   141 Min:     1 Max:   690 Err: 71010 (71.67%)
+2026-07-10 16:38:30,001 INFO o.a.j.r.Summariser: summary +  20874 in 00:00:30 =  695.8/s Avg:   140 Min:     1 Max:   653 Err: 16232 (77.76%) Active: 100 Started: 100 Finished: 0
+2026-07-10 16:38:30,001 INFO o.a.j.r.Summariser: summary = 119960 in 00:03:46 =  531.8/s Avg:   141 Min:     1 Max:   690 Err: 87242 (72.73%)
+2026-07-10 16:39:00,001 INFO o.a.j.r.Summariser: summary +  26234 in 00:00:30 =  874.4/s Avg:   112 Min:     3 Max:   392 Err: 25781 (98.27%) Active: 100 Started: 100 Finished: 0
+2026-07-10 16:39:00,001 INFO o.a.j.r.Summariser: summary = 146194 in 00:04:16 =  572.0/s Avg:   136 Min:     1 Max:   690 Err: 113023 (77.31%)
+2026-07-10 16:39:06,344 INFO o.a.j.r.ResultCollector: Shutdown hook started
+2026-07-10 16:39:06,344 INFO o.a.j.r.ResultCollector: Shutdown hook ended
